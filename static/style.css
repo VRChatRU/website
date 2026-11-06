@@ -1,0 +1,94 @@
+:root {
+    --brand-color: #065cac; /* TRUE */
+    --brand-highlighted-color: #0d8aff;
+    --brand-bg-color: #13171c;
+    --brand-lighter-bg-color: #1e252d;
+    --text-color: white;
+}
+
+body {
+    background-color: var(--brand-bg-color);
+    color: var(--text-color);
+    font-family: Verdana, sans-serif;
+    display: grid;
+    place-items: center;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+}
+
+a {
+    all: unset;
+    cursor: pointer;
+    text-decoration: underline;
+    color: var(--brand-color);
+}
+
+a:hover {
+    color: var(--brand-highlighted-color);
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main {
+    width: 20rem;
+    text-align: center;
+}
+
+ul {
+    all: unset;
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    font-size: 1.1rem;
+    height: fit-content;
+}
+
+ul > li > a {
+    text-decoration: unset;
+    color: var(--text-color);
+    background-color: var(--brand-lighter-bg-color);
+    padding: 1rem;
+    border-radius: 1rem;
+    text-wrap: nowrap;
+    padding-right: 1.4rem;
+}
+
+ul > li > a:hover {
+    background-color: var(--brand-color);
+    color: var(--text-color);
+}
+
+@media screen and (max-width: 80rem) {
+    ul {
+        flex-direction: column;
+        gap: 3rem;
+        text-align: center;
+    }
+}
+/*
+     FILE ARCHIVED ON 02:52:03 Mar 22, 2025 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 22:52:12 Jan 19, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.74
+  exclusion.robots: 0.026
+  exclusion.robots.policy: 0.014
+  esindex: 0.018
+  cdx.remote: 44.711
+  LoadShardBlock: 147.91 (3)
+  PetaboxLoader3.datanode: 127.413 (4)
+  PetaboxLoader3.resolve: 90.955 (2)
+  load_resource: 169.888
+*/
