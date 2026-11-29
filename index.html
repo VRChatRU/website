@@ -1,28 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>🚧 Главная 🚧 - VRChatRU</title>
-    <meta name="description" content="Вебсайт сообщества русскоговорящих пользователей VRChat">
-    <link rel="stylesheet" href="/static/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Главная - VRChatRU</title>
+  <meta name="description" content="Сообщество русскоговорящих пользователей VRChat.">
+  <meta name="theme-color" content="#13171c">
+  <link rel="canonical" href="https://vrcru.org/">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "VRChatRU",
+      "url": "https://vrcru.org/",
+      "inLanguage": "ru"
+    }
+  </script>
+  <link rel="icon" href="static/favicon.ico" sizes="16x16 32x32 48x48" type="image/vnd.microsoft.icon">
+  <link rel="preconnect" href="https://vrchatru.github.io">
+  <link rel="preload" as="image" type="image/webp" href="https://vrchatru.github.io/dynamic-images/weeklyHD.webp" fetchpriority="high">
+  <link id="event-feed" rel="preload" as="fetch" href="https://gist.githubusercontent.com/vard88508/bc8e307bc03bdd2cdb00eb3725c4546a/raw/vrcruEvents.json" crossorigin>
+  <link rel="stylesheet" href="static/style.css">
+  <script src="static/scripts.js" defer></script>
 </head>
 <body>
-    <ul>
-        <li><a href="https://vrcru.org/discord">🌍 Discord Сервер</a></li>
-        <li><a href="https://t.me/vrcru">💬 Telegram Форум</a></li>
-        <li><a href="https://vrc.group/VRCRU.4111">🧑‍🤝‍🧑 VRChat Группа</a></li>
-        <li><a href="/events">📃 Ближайшие События</a></li>
-        <!-- <li><a href="https://t.me/VRChatRU">📰 Telegram Новости</a></li> -->
-        <li><a href="https://help.vrcru.org">🎓 База знаний</a></li>
-        <!-- <li><a href="/weeklyphoto">📸 Фото Недели</a></li> -->
-    </ul>
-    <main>
-        <img src="/static/logo.svg" alt="vrcru․org">
-        <h2>Когда-нибудь здесь будет <a href="https://www.google.com/search?q=крутой дизайн"><em>крутой</em></a> сайт<br></h2>
-        <p>Главное дождитесь...<br></p>
-        <img src="/static/iron_shar.webp">
-    </main>
-    <div></div>
+  <main>
+    <img class="agenda-world" src="https://vrchatru.github.io/dynamic-images/weeklyHD.webp" width="1280" height="720" alt="" fetchpriority="high" decoding="async">
+    <h1 class="visually-hidden"><span translate="no">VRChatRU</span> — сообщество русскоговорящих пользователей <span translate="no">VRChat</span></h1>
+    <div class="lobby">
+      <nav class="wheel-mount" aria-label="Ссылки сообщества">
+        <svg class="wheel" viewBox="-152 -152 304 304" width="304" height="304" aria-hidden="true">
+          <defs>
+            <path id="sector-hit" d="M.5 .00329A.49671 .49671 0 0 1 .99671 .5H.68668A.18668 .18668 0 0 0 .5 .31332Z"/>
+            <clipPath id="hit-help" clipPathUnits="objectBoundingBox"><use href="#sector-hit" transform="rotate(-90 .5 .5)"/></clipPath>
+            <clipPath id="hit-group" clipPathUnits="objectBoundingBox"><use href="#sector-hit"/></clipPath>
+            <clipPath id="hit-discord" clipPathUnits="objectBoundingBox"><use href="#sector-hit" transform="rotate(180 .5 .5)"/></clipPath>
+            <clipPath id="hit-telegram" clipPathUnits="objectBoundingBox"><use href="#sector-hit" transform="rotate(90 .5 .5)"/></clipPath>
+            <radialGradient id="dial-glass" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="151" fr="56.75">
+              <stop stop-color="#1a7c82"/><stop offset=".018" stop-color="#19797d"/>
+              <stop offset=".06" stop-color="#10585d"/><stop offset=".38" stop-color="#0c4b50"/>
+              <stop offset=".75" stop-color="#083c3f"/><stop offset=".94" stop-color="#07363a"/>
+              <stop offset=".985" stop-color="#136469"/><stop offset="1" stop-color="#197b80"/>
+            </radialGradient>
+            <radialGradient id="seams" href="#dial-glass">
+              <stop stop-color="#34868b"/><stop offset=".7" stop-color="#24646a"/><stop offset="1" stop-color="#24646a" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle class="dial" r="151"/>
+          <path class="dividers" d="M-151 0H151M0 -151V151"/>
+          <circle class="well" r="56.75"/>
+          <image href="static/vrcru.svg" x="-44" y="-44" width="88" height="88"/>
+        </svg>
+        <a class="sector help" href="https://help.vrcru.org/" target="_blank" rel="noopener">
+          <span class="face"><span class="sector-icon" aria-hidden="true"></span>База знаний</span>
+        </a>
+        <a class="sector group" href="https://vrc.group/VRCRU.4111" target="_blank" rel="noopener">
+          <span class="face"><span class="sector-icon" aria-hidden="true"></span>Группа <span translate="no">VRChat</span></span>
+        </a>
+        <a class="sector discord" href="https://vrcru.org/discord" target="_blank" rel="noopener">
+          <span class="face" translate="no"><span class="sector-icon" aria-hidden="true"></span>Discord</span>
+        </a>
+        <a class="sector telegram" href="https://t.me/vrcru" target="_blank" rel="noopener">
+          <span class="face" translate="no"><span class="sector-icon" aria-hidden="true"></span>Telegram</span>
+        </a>
+        <svg class="wheel-reticle" viewBox="-152 -152 304 304" aria-hidden="true">
+          <g class="reticle">
+            <circle class="thumb-disc" r="30.8"/><circle r="21"/><circle r="10.4"/>
+          </g>
+        </svg>
+      </nav>
+    </div>
+
+    <section class="meetings" aria-labelledby="meetups-title">
+      <div class="agenda" tabindex="-1">
+        <header class="agenda-head">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7.5 3v4m9-4v4M3 10h18m-13 5h2m4 0h2"/></svg>
+          <h2 id="meetups-title">События на этой неделе</h2>
+          <p id="event-status" role="status"></p>
+          <div class="agenda-controls" hidden>
+            <button type="button" class="events-previous" aria-label="Предыдущие события" aria-controls="event-list" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+            <button type="button" class="events-next" aria-label="Следующие события" aria-controls="event-list" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+          </div>
+        </header>
+        <div class="event-strip">
+          <ol id="event-list" role="list"></ol>
+          <div class="agenda-skeleton" aria-hidden="true"><div></div><div></div><div></div></div>
+          <div class="agenda-empty">
+            <p class="agenda-empty-text" aria-hidden="true"></p>
+            <a class="event-recovery" href="https://vrcru.org/discord" target="_blank" rel="noopener">Анонсы в&nbsp;<span translate="no">Discord</span></a>
+          </div>
+        </div>
+      </div>
+      <template id="event-template">
+        <li>
+          <details class="event-card">
+            <summary>
+              <time class="event-date"><b class="event-day"></b> <span class="event-weekday"></span></time>
+              <span class="event-main">
+                <strong class="event-name" dir="auto"><span class="event-name-text"></span></strong>
+                <span class="event-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l3.5 2"/></svg><time class="event-start"></time><span class="event-live" hidden>Идёт сейчас</span></span>
+              </span>
+            </summary>
+            <div class="event-body" popover="auto" role="region" aria-label="Описание события">
+              <button type="button" class="event-close" aria-label="Закрыть описание"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+              <p class="event-full-name" dir="auto" hidden></p>
+              <p class="event-description" dir="auto"></p>
+              <dl class="event-facts">
+                <div><dt>Длительность</dt><dd><time class="event-duration"></time></dd></div>
+              </dl>
+            </div>
+          </details>
+        </li>
+      </template>
+    </section>
+  </main>
 </body>
 </html>
