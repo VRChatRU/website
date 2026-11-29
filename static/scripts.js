@@ -448,6 +448,7 @@
     endWheelTouch(false);
     if (event.pointerType === 'touch' && wheel.contains(event.target)) {
       touch = { id: event.pointerId, x: event.clientX, y: event.clientY, dragging: false };
+      highlightSector(event.target.closest('.sector'));
       queueMotion(event);
     }
   }

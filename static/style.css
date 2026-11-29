@@ -63,6 +63,7 @@ main::before {
 .dividers { fill: none; stroke: url(#seams); stroke-width: 1.2; }
 .sector { position: absolute; inset: 0; color: white; text-decoration: none; user-select: none; -webkit-tap-highlight-color: transparent; }
 .sector[data-touch-active] { background-color: var(--wheel-highlight); }
+.sector[data-touch-active] .face { transform: scale(1.15); }
 @media (hover: hover) and (pointer: fine) {
   .sector:hover { background-color: var(--wheel-highlight); }
   .sector:hover .face { transform: scale(1.15); }
