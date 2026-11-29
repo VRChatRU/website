@@ -54,6 +54,10 @@ main::before {
   border-radius: 50%; box-shadow: var(--shadow); pointer-events: auto; touch-action: pinch-zoom;
 }
 .wheel { width: 100%; height: auto; }
+.wheel-logo {
+  position: absolute; inset: 0; margin: auto;
+  width: calc(100% * 88 / 304); height: auto; pointer-events: none;
+}
 .dial { fill: url(#dial-glass); }
 .well { fill: #0e181f; }
 .dividers { fill: none; stroke: url(#seams); stroke-width: 1.2; }
@@ -61,6 +65,7 @@ main::before {
 .sector[data-touch-active] { background-color: var(--wheel-highlight); }
 @media (hover: hover) and (pointer: fine) {
   .sector:hover { background-color: var(--wheel-highlight); }
+  .sector:hover .face { transform: scale(1.15); }
 }
 .help { clip-path: url(#hit-help); --sector-icon: url("icon-help.svg"); }
 .group { clip-path: url(#hit-group); --sector-icon: url("icon-group.svg"); }
@@ -68,7 +73,7 @@ main::before {
 .telegram { clip-path: url(#hit-telegram); --sector-icon: url("icon-telegram.svg"); }
 .face {
   position: absolute; left: 26.3158%; top: 15.46%;
-  display: block; translate: -50% 0;
+  display: block; translate: -50% 0; transform-origin: center bottom;
   color: var(--label-color, white); white-space: nowrap;
   font: 600 3.9474cqi/1.15 var(--font-body);
   text-align: center; text-shadow: 0 1px 1.3px #041718;
@@ -230,6 +235,7 @@ main::before {
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
   .agenda-world { transition: transform 250ms ease-out; }
+  .face { transition: transform 110ms ease-out; }
   .event-name[data-overflow] .event-name-text {
     animation: reveal-event-name var(--name-duration, 4s) linear .8s infinite alternate;
   }
